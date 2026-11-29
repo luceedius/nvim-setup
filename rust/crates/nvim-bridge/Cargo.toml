@@ -1,0 +1,18 @@
+[package]
+name = "nvim-bridge"
+version = "0.1.0"
+edition.workspace = true
+
+[features]
+lua = ["dep:mlua"]
+
+[dependencies]
+crossbeam-channel.workspace = true
+erased-serde.workspace = true
+libc.workspace = true
+mlua = { workspace = true, optional = true }
+os_pipe.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

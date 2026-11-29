@@ -1,0 +1,13 @@
+[package]
+name = "mdview"
+version = "0.1.0"
+edition.workspace = true
+
+[lib]
+name = "mdview_native"
+crate-type = ["cdylib"]
+
+[dependencies]
+md-core = { path = "../../crates/md-core" }
+mlua.workspace = true
+nvim-bridge = { path = "../../crates/nvim-bridge", features = ["lua"] }
