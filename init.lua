@@ -4,6 +4,7 @@ vim.g.maplocalleader = ' '
 require('config.options')
 require('config.keymaps')
 require('config.autocmds')
+require('config.lsp_status').setup()
 require('config.rust')
 
 local lazypath = vim.fn.stdpath('data') .. '/lazy/lazy.nvim'

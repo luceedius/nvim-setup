@@ -349,6 +349,11 @@ return {
           },
         },
         lualine_x = {
+          {
+            require('config.lsp_status').status,
+            color = { fg = mono.dim },
+            padding = 0,
+          },
         },
         lualine_y = {},
         lualine_z = {

@@ -394,6 +394,8 @@ Three language servers installed:
 - **rust-analyzer** - Rust development through rustaceanvim and the active Rust toolchain
 - **marksman** - Markdown intelligence
 
+The statusline shows the language servers attached to the current buffer. It is hidden when no server is attached, shows the current work (indexing, percentage, and so on) while a server is busy, and shows `running` once the server is ready.
+
 ### LSP Keybindings (When in a File With LSP)
 ```
 gd           Go to definition
