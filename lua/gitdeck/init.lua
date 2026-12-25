@@ -149,7 +149,7 @@ local function open_file(data)
   local args = { '-C' .. esc(dir), '--untracked-files=no', '--selected-file=' .. esc(dir .. '/' .. path) }
   if data.group == 'staged' then args[#args + 1] = '--cached' end
   vim.list_extend(args, { '--', esc(path) })
-  diff.open(args)
+  diff.open(args, { hide_file_panel = true })
 end
 
 local function on_enter()

@@ -28,11 +28,14 @@ end
 function M._open_diff(args) require('diffview').open(args) end
 
 ---@param args string[]
-function M.open(args)
+---@param opts? { hide_file_panel?: boolean }
+function M.open(args, opts)
   popup:run_in_editor(function()
     M.close()
     M._open_diff(args)
     diff_tab = api.nvim_get_current_tabpage()
+    -- A single-file diff doesn't need the file list; it would contain only a single file.
+    if opts and opts.hide_file_panel then vim.cmd.DiffviewToggleFiles() end
   end)
 end
 
