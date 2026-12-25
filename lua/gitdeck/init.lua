@@ -137,6 +137,9 @@ local function open_file(data)
   -- A collapsed untracked directory has nothing to open.
   if path:sub(-1) == '/' then return end
   local esc = vim.fn.fnameescape
+  -- Leave the diffview tab (layout 2) so the file opens in the editor layout
+  -- instead of inside one of the diff panes.
+  diff.close()
   if #data.untracked > 0 then
     -- Diffview has nothing to compare an untracked file against.
     state.popup:run_in_editor(function() M._exec('edit ' .. esc(repo.path .. '/' .. path)) end)
