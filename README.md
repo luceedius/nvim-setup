@@ -55,7 +55,7 @@ The script does five things:
 2. Creates a symlink from `~/.config/nvim` to the cloned repository. If `~/.config/nvim` already exists, the script moves it to `~/.config/nvim.bak.<timestamp>` first. It never deletes anything.
 3. Builds the native libraries (gitdeck and mdview) with `cargo build --release`.
 4. Installs every plugin at the exact version pinned in `lazy-lock.json`.
-5. Builds the Treesitter parsers for Lua, Vim, Rust, TOML, and Markdown.
+5. Builds the Treesitter parsers for Lua, Vim, Rust, TOML, Markdown, and Svelte.
 
 Because the config is a symlink, you edit the files in the cloned repository and the changes take effect right away. You can commit and push from the same directory.
 
